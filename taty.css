@@ -1,111 +1,227 @@
 *{
-    margin: 2px;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
 }
-.main{
+.product{
+    background-color: orange;
+    padding: 20px;
+    font-weight: bolder;
+    font-size: x-large;
+    justify-content: space-between;
+}
+.product a{
+    text-decoration: none;
+    color: #170149;
+   justify-content: space-between;
+}
+.bar{
+   background-color: rgb(236,147,147);
+   color: blue;
+   font-size: 13px;
+   padding: 20px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+.left{
+    margin-right: 20px;
+}
+.bar.leftspan{
+    margin-right: 20px;
+}
+.bar.rightspan{
+    letter-spacing: 3px;
+}
+header{
+    background-color: #f8f9fa;
+    padding:  40px;
+    border-bottom: 2px solid;
+}
+.head{
     display: flex;
     align-items: center;
-    justify-content: center;
-    height: 60%;
-    background-color: brown;
-
+    gap: 15px;
 }
-h1{
-    flex-direction: column;
-    color: aqua;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-
+.head img{
+    height: 50px;
+    margin-right: 15px;
 }
-p{
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    color: blue;
-    font-weight: bolder;
-    font-size: xx-large;
-
-}
-.main img{
-    width: 50%;
-
-}
-
-.logo{
-     display: flex;
-    justify-content: space-between;
-    background-color: chartreuse;
-    padding: 10px;
-}
-    
-
-.logo h3{
-    color: orange
-  
-}
-.card a{
-    text-decoration: none;
-    color: rgb(0, 255, 76)
-    padding 10px;
-    justify-content: space-between;
+head h3{
+    font-size: 18px;
+    color: #333;
     font-weight: bold;
+    line-height: 1.4;
+    margin-left: 10px;
 }
-.up.p{
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: small;
-
+h3{
+    color: rgb(24, 13, 129);
+    font-weight: bolder;
 }
-.art{
-    background-color: darkgray;
+nav{
+    background-color: #170149;
+    padding: 20px;
+}
+nav ul{
+    list-style: none;
     display: flex;
     flex-wrap: wrap;
-    gap: 40px;
-
 }
-.up{
-    background-color: greenyellow;
-    border-radius: 10px;
-
+nav ul li a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 16px;
+    transition: 0.3s;
 }
-button{
-    background-color: mediumvioletred;
+img[src="leon.jpeg"]{
+    height: 80%;
     width: 100%;
-    height: 40px;
-    border-radius: 20px;
+}
+.service{
+    padding: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+.service h2{
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 30px;
 
 }
-h2{
-    text-align: center;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    text-transform: capitalize;
-    font-size: x-large;
 
+.mean{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+    
+    
+}
+.card{
+    display: flex;
+
+    gap: 20px;
+    padding: 0;
+    width: 400px;
+    margin: 10px;
+}
+.card img{
+    height: 50px;
+    
+    
+}
+.card h3{
+    color: rgb(67, 67, 250);
+    font-size: 16px;
+    line-height: 1.5;
 }
 .div{
+    gap: 15px;
     display: flex;
     flex-wrap: wrap;
-    padding: 2px;
-    color: cornflowerblue;
-    gap: 20px;
-
 }
-.on{
-    border: 2px solid #ac2020;
-    width: 250px;
-    height: 80px;
-    justify-content: center;
-    align-content: center;
-    text-align: center;
-    background-color: saddlebrown;
+.aaa{
+   display: flex;
+   flex-wrap: wrap;
+}
+.contact{
+    background-color: blue;
+    color: rgb(163,54,10);
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.right{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.right p{
+    color: white;
     font-weight: bolder;
-    border-radius: 10px;
 }
 
-.footer{
+.contact img{
+     height: 50px;
+    width: auto;
+     align-items: center;
+}
+footer{
+    background-color: orange;
+        
+}
+.footer-top{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 50px;
+    padding: 60px;
+    max-width: 1100px;
     margin: auto;
-    background-color: blueviolet;
-    height: 150 px;
+    color: blue;
+}
+h3{
+    color: rgb(77, 36, 36);
+
 }
 
-footer p{
-    text-align: center;
+.footer-bottom{
+   background-color: red;
+   color: white;
+   padding: 20px;
+}
+.logo{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+h5{
+    background-color: blueviolet;
+    padding: 30px;
+    font-weight: bolder;
+    font-size: xx-large;
+   
+}
+p1{
+    background-color: aqua;
+    color: #170149;
+    padding: 20px;
     
 }
+h6{
+     font-weight: bolder;
+    font-size: xx-large;
+           
+}
+.table{
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 24px;
+    width: 30%;
+    border-radius: 12px;
+    margin-left: 40px;
+    margin-bottom: 30px;
+}
+th{
+     background-color: rgb(139, 64, 64);
+    
+    color: blue;
+    padding: 10px;
+}
+td{
+     background-color: gray;
+     color: black;
+     padding: 4px;
+}
+h7{
+     font-weight: bolder;
+    font-size: xx-large;
+}
+
+   
+
+
